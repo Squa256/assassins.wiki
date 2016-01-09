@@ -22,7 +22,7 @@ Password
 Email   
 Profile photo    
 Major   
-Games paying in   
+Games playing in   
 Kills in individual games playing in   
 Total kill count   
 Total game win count   
