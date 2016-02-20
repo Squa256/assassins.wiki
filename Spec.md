@@ -42,6 +42,8 @@ Confirmed or pending
 A user may create a new game at any time. When generating a new game, the user must enter a Title and an optional Description. As well, they must specify the number of days each round will be, the game start date (same as the last day new users may join the game), the player number cap if desired and the usernames of any users they would like to initially invite to the game. Each game will have a unique URL and title that can be used to invite new players prior to the game start date
 
 **New Game information:**   
+Name  
+Description
 Registered Players  
 Player cap  
 Start date   
