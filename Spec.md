@@ -16,7 +16,7 @@ Assassination involves a group of players who all receive a target (another game
 ### New User Sign-Up
 A new user can register using their email or Facebook and will specify a password when creating a new account. Users must enter brief profile information to help their targets locate them and will thus be required to upload a profile photo (for email users) and enter their major. From there, they can search for a game by title or enter a specific game URL. A user must send a request to the game admin who will then approve or deny the new player. A user may join multiple games and their targets will displayed on their homepage. As well, a user may remove themselves from a game at any time and their request will be treated as a kill.
 
-**Admin: **
+**Admin:**
 game creators are automatic admins and can add additional admins if desired. These users have the ability to confirm/deny protested kills, end a game, and remove users. 
 
 **User Profile Information:**   
