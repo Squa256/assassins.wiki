@@ -43,7 +43,7 @@ A user may create a new game at any time. When generating a new game, the user m
 
 **New Game information:**   
 Name  
-Description
+Description  
 Registered Players  
 Player cap  
 Start date   
