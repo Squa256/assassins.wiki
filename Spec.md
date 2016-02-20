@@ -80,7 +80,7 @@ Option to create a new user
 **Create New User**  
 Fields for the "User Profile Information" options seen [here](https://github.com/Squa256/assassins/wiki/Spec#new-user-sign-up)  
 
-***User Profile**  
+**User Profile**  
 Displays the "User Profile Information" seen [here](https://github.com/Squa256/assassins/wiki/Spec#new-user-sign-up)  
 
 **User Homepage**  
