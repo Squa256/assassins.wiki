@@ -14,7 +14,10 @@ Assassination involves a group of players who all receive a target (another game
          
 
 ### New User Sign-Up
-A new user can register using their email or Facebook and will specify a password when creating a new account. Users must enter brief profile information to help their targets locate them and will thus be required to upload a profile photo (for email users) and enter their major. From there, they can search for a game by title or enter a specific game URL. A user must send a request to the game admin who will then approve or deny the new player. A user may join multiple games and their targets will displayed on their homepage. As well, a use``r may remove themselves from a game at any time and their request will be treated as a kill.
+A new user can register using their email or Facebook and will specify a password when creating a new account. Users must enter brief profile information to help their targets locate them and will thus be required to upload a profile photo (for email users) and enter their major. From there, they can search for a game by title or enter a specific game URL. A user must send a request to the game admin who will then approve or deny the new player. A user may join multiple games and their targets will displayed on their homepage. As well, a user may remove themselves from a game at any time and their request will be treated as a kill.
+
+**Admin**
+Game creators are automatic admins and can add additional admins if desired. These users have the ability to confirm/deny protested kills, end a game, and remove users. 
 
 **User Profile Information:**   
 Username   
@@ -23,7 +26,7 @@ Email
 Profile photo    
 Major   
 Games playing in   
-Kills in individual games playing in   
+Kills per game
 Total kill count   
 Total game win count   
 
@@ -32,7 +35,8 @@ Alive or dead status
 If dead, confirmed or unconfirmed death   
 Kill count   
 Target    
-Admin or non-admin    
+Admin or non-admin   
+Confirmed or pending 
 
 ###New Game Creation
 A user may create a new game at any time. When generating a new game, the user must enter a Title and an optional Description. As well, they must specify the number of days each round will be, the game start date (same as the last day new users may join the game), the player number cap if desired and the usernames of any users they would like to initially invite to the game. Each game will have a unique URL and title that can be used to invite new players prior to the game start date
@@ -43,6 +47,8 @@ Player cap
 Start date   
 End date  
 Days per round   
+Additional admins
+Player approval preference (can strictly admins confirm users or all players)
 
 **Current Game Information:**   
 List of registered Users   
@@ -57,7 +63,7 @@ List of Dead Users
 Initial assignments will be randomized and every player will receive their target for the round and have an initial kill count of 0. As well, they will be told of the round start date and reminded of the game rules. Users will be notified of their target via email and may visit the site at any time to see their target’s name and profile, their kill count and the round’s end date.
 
 ###Reporting a Kill
-When a user completes a kill, they must login into the site and report their assassination. Once a kill is reported, their target must login and confirm the kill which will be displayed on their homepage. Users may also confirm their kill by having their victim enter their username and password to verify the assassination. Following confirmation, the user will be assigned the target of their old prey.
+When a user completes a kill, they must login into the site and report their assassination. Once a kill is reported, their target is assumed dead unless the kill is protested within 24 hours. If a kill is protested, the admin must login and either confirm or deny the kill and the victim will either continue play or be removed accordingly. Following confirmation, the user will be assigned the target of their old prey.
 
 ###Stagnation
 When a round ends, the system will check for any users who neither killed their target nor were killed. These users will be eliminated from gameplay and the assassin who was targeting them will take over their target. In the case of stagnation chaining (aka their new target also stagnated) the target assignment will continue down the chain until a valid target is found. If no such valid target exists, redistribute all targets until each User has a valid target.
