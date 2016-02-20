@@ -47,16 +47,14 @@ Description
 Registered Players  
 Player cap  
 Start date   
-End date  
 Days per round   
-Additional admins
+Additional admins  
 Player approval preference (can strictly admins confirm users or all players)
 
 **Current Game Information:**   
 List of registered Users   
 Target assignments    
-Start date   
-End date   
+Start date     
 Days per round   
 List of Alive Users   
 List of Dead Users   
